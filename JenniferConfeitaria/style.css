@@ -1,0 +1,96 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #ffffff;
+    color: #333;
+  }
+  
+  header {
+    background-color: #fff0f0;
+    text-align: center;
+    padding: 0;
+  }
+  
+  .logo {
+    width: 100%;
+    object-fit: cover;
+  }
+  
+  nav {
+    background-color: #a80052;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 10px 20px;
+  }
+  
+  .nav-icons {
+    display: flex;
+    gap: 15px;
+  }
+  
+  .icon {
+    width: 30px;
+    height: 30px;
+  }
+  
+  .slogan {
+    text-align: center;
+    margin: 50px;
+    font-weight: bold;
+    font-size: 20px;
+  }
+  
+  .produtos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+  }
+  
+  .card {
+    background-color: #a80052;
+    color: white;
+    width: 180px;
+    border-radius: 10px;
+    text-align: center;
+    padding: 10px;
+  }
+  
+  .card img {
+    width: 100%;
+    border-radius: 10px;
+  }
+  
+  .card p {
+    margin: 10px 0 5px;
+  }
+  
+  .preco {
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  
+  .btn-comprar {
+    background-color: white;
+    color: #a80052;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  footer {
+    background-color: #a80052;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+  }
+  
+  .logo-footer {
+    width: 120px;
+  }
+  
